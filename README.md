@@ -1,5 +1,18 @@
 # 💫 About Me:
-I'm currently working on building end-to-end data solutions - from ETL pipelines using Databricks, PySpark, and AWS to ML models achieving 87% accuracy on product categorization, and interactive dashboards with Power BI and Tableau.<br>I'm looking to collaborate on data engineering pipelines, analytics projects, ML models, real-time streaming with Kafka and Airflow, or cloud data platforms.<br>I'm looking for help with MLOps, distributed computing, advanced cloud architecture (AWS, Azure), and production ML deployment.<br>I'm currently learning Apache Kafka, Airflow, Microsoft Fabric, Deep Learning, NLP, dbt, and Docker.<br>Ask me about Data Engineering (ETL, Databricks, PySpark, AWS, data modeling), Data Analytics (Power BI, Tableau, SQL, dashboards, KPIs), or Data Science (ML models, feature engineering, NLP, Python with Scikit-learn).<br>Fun fact: I went from Java developer to data enthusiast - now I build pipelines, dashboards, and ML models. I've processed 1M+ records, built 10+ dashboards, and trained models on 229K+ datasets!<br>Based in Dublin, Ireland | Stamp 1G Visa Holder
+
+🔭 I'm currently working on building end-to-end data solutions - from ETL pipelines using Databricks, PySpark, and AWS to ML models achieving 87% accuracy on product categorization, and interactive dashboards with Power BI and Tableau.
+
+👯 I'm looking to collaborate on data engineering pipelines, analytics projects, ML models, real-time streaming with Kafka and Airflow, or cloud data platforms.
+
+🤔 I'm looking for help with MLOps, distributed computing, advanced cloud architecture (AWS, Azure), and production ML deployment.
+
+🌱 I'm currently learning Apache Kafka, Airflow, Microsoft Fabric, Deep Learning, NLP, dbt, and Docker.
+
+💬 Ask me about Data Engineering (ETL, Databricks, PySpark, AWS, data modeling), Data Analytics (Power BI, Tableau, SQL, dashboards, KPIs), or Data Science (ML models, feature engineering, NLP, Python with Scikit-learn).
+
+⚡ Fun fact: I went from Java developer to data enthusiast - now I build pipelines, dashboards, and ML models. I've processed 1M+ records, built 10+ dashboards, and trained models on 229K+ datasets!
+
+📍 Based in Dublin, Ireland | Stamp 1G Visa Holder
 
 
 ## 🌐 Socials:
